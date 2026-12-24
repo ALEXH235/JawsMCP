@@ -1,0 +1,27 @@
+[project]
+name = "jawsmcp"
+version = "0.1.0"
+description = "MCP server for testing accessibility with the JAWS screen reader"
+authors = [
+    { name = "Alex Hawkins", email = "157651051+ALEXH235@users.noreply.github.com" }
+]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+dependencies = [
+    "comtypes>=1.5.0",
+    "mcp[cli]>=2.3.0",
+]
+
+[project.scripts]
+jawsmcp = "jawsmcp.server:main"
+jawsmcp-install = "jawsmcp.install:main"
+
+[build-system]
+requires = ["uv_build>=0.9.27,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

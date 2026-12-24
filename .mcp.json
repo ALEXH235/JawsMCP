@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jaws": {
+      "command": "uv",
+      "args": ["run", "jawsmcp"]
+    }
+  }
+}

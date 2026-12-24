@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>JAWS MCP test page</title>
+</head>
+<body>
+<h1>Test page heading</h1>
+<p>First paragraph of the test page.</p>
+<h2>Form section</h2>
+<form onsubmit="return false">
+  <label for="name">Full name</label>
+  <input id="name" type="text" aria-describedby="hint">
+  <span id="hint">As shown on your passport</span>
+  <label><input id="agree" type="checkbox"> I agree to the terms</label>
+  <button id="save" type="button" onclick="document.getElementById('status').textContent = 'Changes saved at step ' + (++n)">Save changes</button>
+  <button id="bad" type="button"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></button>
+</form>
+<div id="status" role="status" aria-live="polite"></div>
+<h2>Links section</h2>
+<a href="#top">Back to top</a>
+<script>var n = 0;</script>
+</body>
+</html>
